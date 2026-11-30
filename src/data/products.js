@@ -1208,5 +1208,16 @@ export const productData = [
     "date": "2026-11-06",
     "image": "/products/bacun-norte.jpg",
     "panorama": "/panoramas/bacun-norte.jpg"
+  },
+  {
+    "slug": "tesorero",
+    "title": "Tesorero (2.570m)",
+    "category": "Cimas",
+    "excerpt": "Panorama estival desde el pico Tesorero. (Picos de Europa)",
+    "description": "Viernes, 21 de agosto de 2018.\n\nEstas son las magníficas vistas desde la cima del pico Tesorero, en el corazón de los Picos de Europa.",
+    "date": "2018-08-21",
+    "image": "/products/tesorero.jpg",
+    "panorama": "/panoramas/tesorero.jpg"
   }
+
 ];
