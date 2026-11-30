@@ -1214,10 +1214,20 @@ export const productData = [
     "title": "Tesorero (2.570m)",
     "category": "Cimas",
     "excerpt": "Panorama estival desde el pico Tesorero. (Picos de Europa)",
-    "description": "Viernes, 21 de agosto de 2018.\n\nEstas son las magníficas vistas desde la cima del pico Tesorero, en el corazón de los Picos de Europa.",
+    "description": "Martes, 21 de agosto de 2018.\n\nEstas son las magníficas vistas desde la cima del pico Tesorero, en el corazón de los Picos de Europa.",
     "date": "2018-08-21",
     "image": "/products/tesorero.jpg",
     "panorama": "/panoramas/tesorero.jpg"
+  },
+  {
+    "slug": "ferrata_valdeon",
+    "title": "Vía Ferrata de Valdeón",
+    "category": "Lugares",
+    "excerpt": "Uno de los puntos del recorrido de la Vía Ferrata de Valdeón. (Picos de Europa)",
+    "description": "Miércoles, 22 de agosto de 2018, sobre las 2:15pm.\n\nEn algún punto del recorrido de la vía ferrata de Valdeón, nuestro especialista plantó el trípode para capturar esta imagen.",
+    "date": "2018-08-22",
+    "image": "/products/ferrata_valdeon.jpg",
+    "panorama": "/panoramas/ferrata_valdeon.jpg"
   }
 
 ];
