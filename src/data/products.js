@@ -1228,6 +1228,16 @@ export const productData = [
     "date": "2018-08-22",
     "image": "/products/ferrata_valdeon.jpg",
     "panorama": "/panoramas/ferrata_valdeon.jpg"
+  },
+  {
+    "slug": "guara",
+    "title": "Tozal de Guara",
+    "category": "Cimas",
+    "excerpt": "El estandarte de la Sierra de Guara.",
+    "description": "Martes, 8 de diciembre de 2026, sobre las 3:20pm.\n\nEn la cumbre del Tozal de Guara, máxima altura del P.N. de la Sierra y los Cañones de Guara. Como es bastante habitual en estas fechas, la niebla forma al sur un sereno mar de nubes.",
+    "date": "2026-12-08",
+    "image": "/products/guara.jpg",
+    "panorama": "/panoramas/guara.jpg"
   }
 
 ];
